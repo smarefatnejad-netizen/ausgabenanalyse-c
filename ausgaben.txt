@@ -1,0 +1,3 @@
+Brot 220
+Kaffee 350
+Milch 130
